@@ -23,10 +23,18 @@ Exploring nearly 480,000 grocery orders from Instacart to understand when people
 - A typical order contains **5–6 items**; most have between 1 and 20.
 - The top 20 most popular products are almost all **fresh produce** (plus milk). Produce and dairy also lead the reorder list.
 
+## How to run
+```bash
+pip install -r requirements.txt
+jupyter notebook notebook.ipynb
+```
+The notebook expects the data at `/datasets/` (instacart_orders.csv, products.csv, order_products.csv, aisles.csv, departments.csv). The data belongs to TripleTen, so it isn't included here.
+
 ## Tools
 Python, pandas, matplotlib, Jupyter Notebook
 
 ## Files
+- `requirements.txt`: Python packages needed
 - `notebook.ipynb`: the full analysis with charts
 
 ---
